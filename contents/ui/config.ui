@@ -4,14 +4,48 @@
  <widget class="QWidget" name="KWin::YakuakeSnapConfigForm">
   <layout class="QFormLayout" name="formLayout">
    <item row="0" column="0">
-    <widget class="QLabel" name="label_TargetY">
+    <widget class="QLabel" name="label_TrackMaximized">
      <property name="text">
-      <string>Top Y Offset (px):</string>
+      <string>Use a separate offset while a window is maximized:</string>
      </property>
     </widget>
    </item>
    <item row="0" column="1">
+    <widget class="QCheckBox" name="kcfg_TrackMaximized">
+     <property name="text">
+      <string>Automatic</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="label_TargetY">
+     <property name="text">
+      <string>Y offset with the panel floating (px):</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1">
     <widget class="QSpinBox" name="kcfg_TargetY">
+     <property name="minimum">
+      <number>0</number>
+     </property>
+     <property name="maximum">
+      <number>500</number>
+     </property>
+     <property name="suffix">
+      <string> px</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="label_TargetYMaximized">
+     <property name="text">
+      <string>Y offset with the panel attached (px):</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="1">
+    <widget class="QSpinBox" name="kcfg_TargetYMaximized">
      <property name="minimum">
       <number>0</number>
      </property>

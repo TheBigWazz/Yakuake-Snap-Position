@@ -6,11 +6,11 @@
                 "Name": "TheBigWazz"
             }
         ],
-        "Description": "Forces Yakuake Y-position on every expand to eliminate gaps under floating top panels",
+        "Description": "Forces Yakuake Y-position on every expand, with a separate offset for when a maximized window makes a floating panel attach to the screen edge",
         "Id": "yakuake-snap",
         "License": "GPL-3.0-or-later",
         "Name": "Yakuake Snap Position",
-        "Version": "1.1"
+        "Version": "1.2"
     },
     "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted",
     "X-Plasma-API": "javascript",

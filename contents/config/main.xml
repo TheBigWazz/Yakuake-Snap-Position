@@ -6,8 +6,16 @@
     <kcfgfile name=""/>
     <group name="">
         <entry name="TargetY" type="Int">
-            <label>Target Y Position (px)</label>
+            <label>Target Y Position (px) while the panel is floating</label>
             <default>46</default>
+        </entry>
+        <entry name="TargetYMaximized" type="Int">
+            <label>Target Y Position (px) while the panel is attached to the screen edge</label>
+            <default>38</default>
+        </entry>
+        <entry name="TrackMaximized" type="Bool">
+            <label>Switch offsets while a window is maximized</label>
+            <default>true</default>
         </entry>
     </group>
 </kcfg>
